@@ -25,13 +25,13 @@ const Contact: React.FC = () => {
                <div className="p-8 bg-slate-900/50 border border-slate-800 rounded-3xl hover:border-teal-500/20 transition-all">
                   <h4 className="text-teal-400 text-xs font-bold uppercase tracking-widest mb-8">Primary Channels</h4>
                   <div className="space-y-6">
-                    <a href="mailto:iam@barnabasmichael.com" className="flex items-center gap-6 group">
+                    <a href="mailto:barnee@zohomail.eu" className="flex items-center gap-6 group">
                        <div className="w-14 h-14 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-center text-slate-400 group-hover:bg-teal-500 group-hover:text-slate-950 transition-all">
                           <Mail className="w-6 h-6" />
                        </div>
                        <div className="overflow-hidden">
                           <div className="text-[10px] text-slate-600 font-bold uppercase tracking-widest mb-1">Email</div>
-                          <div className="text-lg text-white font-medium group-hover:text-teal-400 transition-colors truncate">iam@barnabasmichael.com</div>
+                          <div className="text-lg text-white font-medium group-hover:text-teal-400 transition-colors truncate">barnee@zohomail.eu</div>
                        </div>
                     </a>
                     

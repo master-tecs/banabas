@@ -51,8 +51,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     id: "clean-core",
     company: "Reckitt",
     title: 'The "Clean Core" Initiative',
-    imageUrl:
-      "https://images.unsplash.com/photo-1551288049-bbbda536639a?q=80&w=1200&auto=format&fit=crop",
+    imageUrl: "/images/project2.png",
     singleMessage:
       "Scaling business intelligence requires a foundation of high-integrity data.",
     category: "MasterData",

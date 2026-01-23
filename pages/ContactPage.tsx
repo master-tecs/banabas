@@ -21,13 +21,13 @@ const ContactPage: React.FC = () => {
                <div>
                   <h3 className="text-teal-400 text-xs font-bold uppercase tracking-widest mb-8">Primary Channels</h3>
                   <div className="space-y-6">
-                    <a href="mailto:iam@barnabasmichael.com" className="flex items-center gap-6 group">
+                    <a href="mailto:barnee@zohomail.eu" className="flex items-center gap-6 group">
                        <div className="w-16 h-16 rounded-3xl bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 group-hover:bg-teal-500 group-hover:text-slate-950 transition-all">
                           <Mail className="w-7 h-7" />
                        </div>
                        <div>
                           <div className="text-xs text-slate-600 font-bold uppercase tracking-widest mb-1">Email Directly</div>
-                          <div className="text-xl text-white font-medium group-hover:text-teal-400 transition-colors">iam@barnabasmichael.com</div>
+                          <div className="text-xl text-white font-medium group-hover:text-teal-400 transition-colors">barnee@zohomail.eu</div>
                        </div>
                     </a>
                     
